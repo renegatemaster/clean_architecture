@@ -1,0 +1,6 @@
+package com.renegatemaster.cleanarchitecture.domain.model
+
+class UserName(
+    val firstName: String,
+    val lastName: String,
+)
